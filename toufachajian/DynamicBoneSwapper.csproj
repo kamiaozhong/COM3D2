@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Release</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{3A978D03-9BB4-DB4A-41B2-E4799E1ADB29}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>DynamicBoneMod</RootNamespace>
+    <AssemblyName>DynamicBoneSwapper</AssemblyName>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- References with NO HINT PATHS, as per your correct example. -->
+    <Reference Include="0Harmony">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Assembly-CSharp">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Assembly-CSharp-firstpass">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="BepInEx">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="UnityEngine">
+      <Private>False</Private>
+	</Reference>
+	<Reference Include="Newtonsoft.Json">
+      <Private>False</Private>
+    </Reference>  
+    <!-- It also needs a reference to our own DLL. No path needed. -->
+    <Reference Include="CustomDynamicBone">
+      <Private>False</Private>
+      <Aliases>global</Aliases>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DynamicBoneSwapper.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <PropertyGroup>
+    <!-- 
+      Your example shows an empty PostBuildEvent.
+      This is where the copy commands would go.
+      Please replace YOUR_PLUGINS_VARIABLE with your variable name.
+    -->
+    <PostBuildEvent>copy "$(TargetDir)CustomDynamicBone.dll" "$(YOUR_PLUGINS_VARIABLE)\"
+copy "$(TargetPath)" "$(YOUR_PLUGINS_VARIABLE)\"</PostBuildEvent>
+  </PropertyGroup>
+</Project>

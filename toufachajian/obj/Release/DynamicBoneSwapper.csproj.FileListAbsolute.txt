@@ -1,0 +1,6 @@
+T:\toufachajian\bin\Release\DynamicBoneSwapper.dll
+T:\toufachajian\bin\Release\DynamicBoneSwapper.pdb
+T:\toufachajian\obj\Release\DynamicBoneSwapper.csproj.AssemblyReference.cache
+T:\toufachajian\obj\Release\DynamicBoneSwapper.csproj.CoreCompileInputs.cache
+T:\toufachajian\obj\Release\DynamicBoneSwapper.dll
+T:\toufachajian\obj\Release\DynamicBoneSwapper.pdb

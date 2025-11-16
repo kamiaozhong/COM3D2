@@ -1,0 +1,6 @@
+T:\toufachajian\bin\Release\CustomDynamicBone.dll
+T:\toufachajian\bin\Release\CustomDynamicBone.pdb
+T:\toufachajian\obj\Release\CustomDynamicBone.csproj.AssemblyReference.cache
+T:\toufachajian\obj\Release\CustomDynamicBone.csproj.CoreCompileInputs.cache
+T:\toufachajian\obj\Release\CustomDynamicBone.dll
+T:\toufachajian\obj\Release\CustomDynamicBone.pdb
